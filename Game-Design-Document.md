@@ -21,10 +21,16 @@ This game is geared towards young adults, roughly between the ages of 18-25. Gea
 This game would be categorized as a dungeon crawler adventure game.
 
 ### 2.4 Setting
-Night Quest takes place in a Medieval Fantasy world called Luxland
+Night Quest takes place in a Medieval Fantasy world called Lutrata
 
 ### 2.5 World Structure
 Roughly linear structure with some branching paths. Players are able to move from one "zone" to the next. Similar to world navigation found in Pokémon. Where players can move from one route to another, with a relatively linear structure.
+
+### 2.6 Player
+This is a single player game, controlling a single character.
+
+### 2.7 Core Loop
+Exploring an area by solving small puzzles to progress further, walking around, and attacking enemies.
 
 ## Gameplay
 
