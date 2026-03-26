@@ -32,7 +32,19 @@ This is a single player game, controlling a single character.
 ### 2.7 Core Loop
 Exploring an area by solving small puzzles to progress further, walking around, and attacking enemies.
 
-## Gameplay
+### 2.8 Look and Feel
+Classic pixel art graphics, that retain a fresh feel. With a high fantasy designs and atmosphere. The game play itself is simple, but pulls in with a deep and human story.
+
+## 3. Gameplay
+### 3.1 Objectives
+**Primary Objectives:** The primary objective of the game is to work your way to the wizard's lair, defeat him, and destroy his plan to plunge the kingdom into an eternal night.
+
+**Secondary Objectives:**
+- Collect treasures
+- Help townspeople, villagers, and magical creatures with smaller quests around the town and forests
+
+### 3.2
+The player will progress through a series of different regions and levels, solving a smaller issue in each one in order to unlock a path forward. Each region will have a "main quest" that the player must complete in order to move forward; but there is also smaller quests the player can complete to help out and gain special rewards.
 
 ## Mechanics
 
