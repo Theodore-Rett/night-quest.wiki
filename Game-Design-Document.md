@@ -47,8 +47,12 @@ Classic pixel art graphics, that retain a fresh feel. With a high fantasy design
 The player will progress through a series of different regions and levels, solving a smaller issue in each one in order to unlock a path forward. Each region will have a "main quest" that the player must complete in order to move forward; but there is also smaller quests the player can complete to help out and gain special rewards.
 
 ## Mechanics
+Two types of attack, long range and short range. Short range attacks are done with a sword, and can be equipped by clicking the "1" key. A user left clicks to swing the sword, and if they click on an enemy and the enemy is within range they will deal damage. Long range attacks are equipped by clicking "2". The user can then click to shoot an arrow from their bow. An arrow will fly straight out from the players location in the direction they are currently facing. If the projectile collides with and enemy they will take damage.
 
 ## Graphics and Audio
+Graphics for this game are created in [Aseprite](https://www.aseprite.org/). And have a retro fantasy feel to them.
+
+Audio is being sourced from free open source sites, or created in house.
 
 ## Story and Narrative
 
